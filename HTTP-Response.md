@@ -33,10 +33,28 @@ X-Pad: avoid browser bug
 
 ### Headers
 
+참조: https://developer.mozilla.org/ko/docs/Web/HTTP/Headers
+
 - 응답과 관련된 메타 데이터 제공
-    - 리소스의 MIME type
-    - Content length
-    - Cookie
+1. **200 OK**:  HTTP 상태 코드와 상태 메시지
+2. **Access-Control-Allow-Origin:** **이 응답이 주어진 origin으로부터의 요청 코드와 공유될 수 있는지를 나타냄
+3. **Connection**: 현재의 전송이 완료된 후 네트워크 접속을 유지할지 말지 제어
+4. **Content-Encoding**: 미디어 타입을 압축하기 위해 사용
+5. **Content-Length**: 응답 본문의 길이(바이트 단위)
+    - 클라이언트가 네트워크 연결을 언제 닫을지를 결정하는 데 도움
+6. **Content-Type**: 리소스의 MIME 타입을 나타냄
+7. **Location**: 클라이언트가 요청한 리소스가 다른 위치로 이동했을 경우, 이 새로운 위치(URL)를 지정하는 데 사용
+    - 대개 3xx(리다이렉션) 상태 코드와 함께 사용
+8. **Date**: 메시지가 만들어진 날짜와 시간
+9. **Etag**: 리소스의 버전을 나타내는 식별자
+10. **Keep-Alive**: 송신자가 연결에 대한 타임아웃, 요청 최대 개수
+11. **Last-Modified**: 원본 서버가 리소스가 마지막으로 수정되었다고 생각하는 날짜와 시간
+12. **Server**: 요청을 처리하는 서버의 소프트웨어 정보
+13. **Set-Cookie**: 서버에서 사용자 브라우저에 쿠키를 전송하기 위해 사용
+14. **Transfer-Encoding**: 사용자에게 entity를 안전하게 전송하기 위해 사용하는 인코딩 형식 지정
+15. **Vary**: 요청 메시지의 메서드 및 URL을 제외하고 응답 내용에 영향을 준 부분 설명
+16. **X-Backend-Server, X-Cache-Info, X-kuma-revision, x-frame-options**: 사용자 정의 헤더
+    - "X-" 접두사: 이 헤더가 비표준이라는 것을 나타냄
 
 ### Body
 
